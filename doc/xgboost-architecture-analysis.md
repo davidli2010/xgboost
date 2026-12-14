@@ -617,6 +617,8 @@ struct GBTreeModel : public Model {
 
 ### 6.4 五个核心接口
 
+> 本节提供接口概览；六个核心头文件的逐项说明、关键数据结构和调用依赖见[核心接口源码解析](xgboost-core-interfaces.md)。
+
 #### 6.4.1 Learner
 
 `include/xgboost/learner.h`：
