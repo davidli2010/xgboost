@@ -9,6 +9,8 @@
 - `include/xgboost/data.h`
 - `include/xgboost/context.h`
 
+`DMatrix` 的具体数据页面、CPU/CUDA/SYCL 格式路径以及新后端数据适配步骤见[DMatrix 数据格式分析报告](xgboost-dmatrix-formats.md)。
+
 重点是说明关键类型的职责、主要接口契约，以及它们如何组成 XGBoost 的端到端功能。整体可以分成四条主要功能链——数据表示与 I/O、设备与运行时、训练、预测——并由模型持久化、分布式通信、配置与注册、外部 API 等横向能力支撑。本文聚焦这六个接口；相关实现分布在 `src/learner.cc`、`src/gbm/`、`src/tree/`、`src/predictor/`、`src/data/`、`src/collective/` 和 API/binding 代码中。
 
 ---
